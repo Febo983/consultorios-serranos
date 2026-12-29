@@ -305,7 +305,6 @@
     <div class="constraints">
       <span><b>Lun-Jue</b> · bloque de 2hs (9-11, flexible hasta 22)</span>
       <span><b>Viernes</b> libre</span>
-      <span><b>9-27 oct</b> viaje, sin trabajo</span>
     </div>
   </header>
 
@@ -380,40 +379,78 @@
   ];
 
   var DEFAULT_TASKS = [
-    {id:"t1", section:"rrhh", title:"Fijar fecha límite go/no-go (15/09/2026)", note:"Si no se confirman a tiempo, activar plan B de lanzamiento en fases", priority:"critico", date:"2026-08-17", done:false, journal:"", outcome:null},
-    {id:"t2", section:"rrhh", title:"Confirmar Clínica Médica — hablar con Dra. Wilant", note:"Pilar diferenciador del proyecto", priority:"critico", date:"2026-08-18", done:false, journal:"", outcome:null},
-    {id:"t3", section:"rrhh", title:"Confirmar Pediatría — activar contactos de Clara", note:"Segunda especialidad diferenciadora", priority:"critico", date:"2026-08-19", done:false, journal:"", outcome:null},
-    {id:"t4", section:"rrhh", title:"Cerrar negociación Cardiología", note:"En charla activa", priority:"alta", date:"2026-08-25", done:false, journal:"", outcome:null},
-    {id:"t5", section:"rrhh", title:"Reunión con Marcelo — definir modalidad", note:"A demanda vs. turno programado · imágenes portátiles", priority:"alta", date:"2026-08-26", done:false, journal:"", outcome:null},
-    {id:"t6", section:"rrhh", title:"Tramitar habilitación Radiofísica Sanitaria (Marcelo)", note:"Art. 9.2.d · Colegio de Médicos", priority:"alta", date:"2026-08-27", done:false, journal:"", outcome:null},
-    {id:"t7", section:"rrhh", title:"Confirmar Ginecología/Obstetricia — Dr. Medina", note:"Opción A", priority:"normal", date:"2026-09-01", done:false, journal:"", outcome:null},
-    {id:"t8", section:"rrhh", title:"Contactar candidatos de Nutrición", note:"2 candidatos en agenda", priority:"normal", date:"2026-09-02", done:false, journal:"", outcome:null},
-    {id:"t9", section:"rrhh", title:"Investigar candidato para Gastroenterología", note:"", priority:"normal", date:"2026-09-03", done:false, journal:"", outcome:null},
+    {id:"t1", section:"rrhh", title:"Fijar fecha límite para confirmar Clínica Médica", note:"Si no se confirma a tiempo, abrir con las especialidades ya confirmadas", priority:"critico", date:"2027-01-05", done:false, journal:"", outcome:null},
+    {id:"t2", section:"rrhh", title:"Confirmar Clínica Médica — hablar con Dra. Wilant", note:"Pilar diferenciador del proyecto", priority:"critico", date:"2027-01-04", done:false, journal:"", outcome:null},
+    {id:"t3", section:"rrhh", title:"Definir día y horario de Pediatría — Mario", note:"Ya está en el equipo", priority:"alta", date:"2027-01-05", done:false, journal:"", outcome:null},
+    {id:"t4", section:"rrhh", title:"Cerrar negociación Cardiología", note:"En charla activa", priority:"alta", date:"2027-01-20", done:false, journal:"", outcome:null},
+    {id:"t5", section:"rrhh", title:"Reunión con Marcelo — definir modalidad", note:"En charla · a demanda vs. turno programado", priority:"alta", date:"2027-01-19", done:false, journal:"", outcome:null},
+    {id:"t6", section:"rrhh", title:"Tramitar habilitación Radiofísica Sanitaria (Marcelo)", note:"Art. 9.2.d · Colegio de Médicos", priority:"alta", date:"2027-01-28", done:false, journal:"", outcome:null},
+    {id:"t7", section:"rrhh", title:"Confirmar Ginecología/Obstetricia — Dr. Medina", note:"Opción A", priority:"normal", date:"2027-02-02", done:false, journal:"", outcome:null},
+    {id:"t8", section:"rrhh", title:"Definir día y horario de Nutrición — Daniela", note:"Ya está en el equipo", priority:"alta", date:"2027-01-11", done:false, journal:"", outcome:null},
+    {id:"t9", section:"rrhh", title:"Investigar candidato para Gastroenterología", note:"", priority:"normal", date:"2027-02-03", done:false, journal:"", outcome:null},
+    {id:"t30", section:"rrhh", title:"Definir día y horario de Traumatología — Ivan", note:"Ya está en el equipo", priority:"alta", date:"2027-01-06", done:false, journal:"", outcome:null},
+    {id:"t31", section:"rrhh", title:"Definir día y horario de Oftalmología — Corina", note:"Urgencias: deriva a Clínica Santa Lucía", priority:"alta", date:"2027-01-07", done:false, journal:"", outcome:null},
+    {id:"t32", section:"rrhh", title:"Evaluar sumar Psicología infantil", note:"Es una posibilidad", priority:"normal", date:"2027-02-22", done:false, journal:"", outcome:null},
 
-    {id:"t10", section:"hab", title:"Reunión con Iván Soule — arrancar trámite", note:"Primer paso formal, depende de la fecha de apertura", priority:"critico", date:"2026-08-20", done:false, journal:"", outcome:null},
-    {id:"t11", section:"hab", title:"Obtener planos y documentación del local", note:"Medidas oficiales", priority:"alta", date:"2026-09-07", done:false, journal:"", outcome:null},
-    {id:"t12", section:"hab", title:"Certificado de habilitación eléctrica y gas", note:"", priority:"alta", date:"2026-09-08", done:false, journal:"", outcome:null},
-    {id:"t13", section:"hab", title:"Confeccionar cartelería obligatoria", note:"Horarios, matrícula, derechos del paciente", priority:"normal", date:"2026-09-21", done:false, journal:"", outcome:null},
-    {id:"t14", section:"hab", title:"Contratar seguro de responsabilidad civil", note:"", priority:"normal", date:"2026-09-22", done:false, journal:"", outcome:null},
+    {id:"t10", section:"hab", title:"Habilitación: seguir la evaluación individual con Ivan Soule", note:"En evaluación individual", priority:"critico", date:"2027-01-04", done:false, journal:"", outcome:null},
+    {id:"t11", section:"hab", title:"Obtener planos y documentación del local", note:"Medidas oficiales", priority:"alta", date:"2027-01-14", done:false, journal:"", outcome:null},
+    {id:"t12", section:"hab", title:"Certificado de habilitación eléctrica y gas", note:"", priority:"alta", date:"2027-01-18", done:false, journal:"", outcome:null},
+    {id:"t13", section:"hab", title:"Confeccionar cartelería obligatoria", note:"Horarios, matrícula, derechos del paciente", priority:"normal", date:"2027-02-18", done:false, journal:"", outcome:null},
+    {id:"t14", section:"hab", title:"Contratar seguro de responsabilidad civil", note:"", priority:"normal", date:"2027-02-01", done:false, journal:"", outcome:null},
 
-    {id:"t15", section:"ooss", title:"Decidir modelo: particular o con OOSS", note:"Define toda la estrategia comercial", priority:"critico", date:"2026-08-24", done:false, journal:"", outcome:null},
-    {id:"t16", section:"ooss", title:"Si OOSS: iniciar gestión convenio IOMA", note:"Prioridad zona", priority:"alta", date:"2026-09-09", done:false, journal:"", outcome:null},
-    {id:"t17", section:"ooss", title:"Si OOSS: gestionar convenio PAMI", note:"", priority:"alta", date:"2026-09-10", done:false, journal:"", outcome:null},
-    {id:"t18", section:"ooss", title:"Charlar con cada profesional sobre su preferencia", note:"Particular vs. OOSS", priority:"normal", date:"2026-09-17", done:false, journal:"", outcome:null},
+    {id:"t15", section:"ooss", title:"Decidir modelo: particular o con OOSS", note:"Decidido: lo elige cada profesional", priority:"critico", date:"2026-12-29", done:true, journal:"", outcome:null},
+    {id:"t16", section:"ooss", title:"Convenio IOMA, para quienes elijan OOSS", note:"Prioridad zona", priority:"alta", date:"2027-01-26", done:false, journal:"", outcome:null},
+    {id:"t17", section:"ooss", title:"Convenio PAMI, para quienes elijan OOSS", note:"", priority:"alta", date:"2027-01-27", done:false, journal:"", outcome:null},
+    {id:"t18", section:"ooss", title:"Charlar con cada profesional sobre su preferencia", note:"Particular vs. OOSS", priority:"normal", date:"2027-01-12", done:false, journal:"", outcome:null},
 
-    {id:"t19", section:"mkt", title:"Diseñar plan de lanzamiento en fases", note:"Contingencia — sombrero verde", priority:"alta", date:"2026-09-16", done:false, journal:"", outcome:null},
-    {id:"t20", section:"mkt", title:"Crear perfil Google My Business", note:"Consultorios Serranos", priority:"alta", date:"2026-09-28", done:false, journal:"", outcome:null},
-    {id:"t21", section:"mkt", title:"Abrir Instagram y Facebook", note:"", priority:"alta", date:"2026-09-29", done:false, journal:"", outcome:null},
-    {id:"t22", section:"mkt", title:"Landing page / web simple", note:"Especialidades, horarios y turnos", priority:"normal", date:"2026-09-30", done:false, journal:"", outcome:null},
-    {id:"t23", section:"mkt", title:"Organizar Jornada de Salud Comunitaria", note:"Lanzamiento, feb–mar 2027", priority:"normal", date:"2026-10-29", done:false, journal:"", outcome:null},
-    {id:"t24", section:"mkt", title:"Alianzas con farmacias y comercios del pueblo", note:"Puntos de info", priority:"normal", date:"2026-11-02", done:false, journal:"", outcome:null},
+    {id:"t19", section:"mkt", title:"Diseñar plan de lanzamiento en fases", note:"Contingencia — sombrero verde", priority:"alta", date:"2027-02-16", done:false, journal:"", outcome:null},
+    {id:"t20", section:"mkt", title:"Crear perfil Google My Business", note:"Consultorios Serranos", priority:"alta", date:"2027-02-11", done:false, journal:"", outcome:null},
+    {id:"t21", section:"mkt", title:"Abrir Instagram y Facebook", note:"", priority:"alta", date:"2027-02-15", done:false, journal:"", outcome:null},
+    {id:"t22", section:"mkt", title:"Landing page / web simple", note:"Especialidades, horarios y turnos", priority:"normal", date:"2027-02-17", done:false, journal:"", outcome:null},
+    {id:"t23", section:"mkt", title:"Organizar Jornada de Salud Comunitaria", note:"Lanzamiento, feb–mar 2027", priority:"normal", date:"2027-02-25", done:false, journal:"", outcome:null},
+    {id:"t24", section:"mkt", title:"Alianzas con farmacias y comercios del pueblo", note:"Puntos de info", priority:"normal", date:"2027-02-24", done:false, journal:"", outcome:null},
 
-    {id:"t25", section:"fin", title:"Confirmar valor final del alquiler y condiciones", note:"", priority:"alta", date:"2026-09-23", done:false, journal:"", outcome:null},
-    {id:"t26", section:"fin", title:"Definir distribución de honorarios por profesional", note:"Porcentajes", priority:"alta", date:"2026-09-24", done:false, journal:"", outcome:null},
-    {id:"t27", section:"fin", title:"Definir sistema de turnos / software de gestión", note:"", priority:"normal", date:"2026-10-01", done:false, journal:"", outcome:null},
-    {id:"t28", section:"fin", title:"Estrategia Concepción: absorber o competir", note:"Con consultorios vecinos", priority:"normal", date:"2026-10-05", done:false, journal:"", outcome:null},
-    {id:"t29", section:"fin", title:"Contratar secretaria/administrativa", note:"Antes de la apertura", priority:"normal", date:"2026-11-03", done:false, journal:"", outcome:null}
+    {id:"t25", section:"fin", title:"Confirmar valores de alquiler, secretaria y servicios", note:"Los de la página son estimados", priority:"alta", date:"2027-01-13", done:false, journal:"", outcome:null},
+    {id:"t26", section:"fin", title:"Definir distribución de honorarios por profesional", note:"Porcentajes", priority:"alta", date:"2027-01-25", done:false, journal:"", outcome:null},
+    {id:"t27", section:"fin", title:"Definir sistema de turnos / software de gestión", note:"", priority:"normal", date:"2027-02-04", done:false, journal:"", outcome:null},
+    {id:"t28", section:"fin", title:"Concepción: iniciar la charla de alianza", note:"Plan elegido: alianza o absorción", priority:"normal", date:"2027-01-21", done:false, journal:"", outcome:null},
+    {id:"t29", section:"fin", title:"Contratar secretaria/administrativa", note:"Antes de la apertura", priority:"normal", date:"2027-02-10", done:false, journal:"", outcome:null},
+    {id:"t33", section:"fin", title:"Stand de suplementos nutricionales — Mauro (Corppo)", note:"A sumar", priority:"normal", date:"2027-02-23", done:false, journal:"", outcome:null}
   ];
+
+  // Reprogramación dic-2026: valores originales, para actualizar sólo lo que no se editó a mano.
+  var PREV_TASKS = {"t1": ["Fijar fecha límite go/no-go (15/09/2026)", "Si no se confirman a tiempo, activar plan B de lanzamiento en fases", "2026-08-17", "critico"],
+    "t2": ["Confirmar Clínica Médica — hablar con Dra. Wilant", "Pilar diferenciador del proyecto", "2026-08-18", "critico"],
+    "t3": ["Confirmar Pediatría — activar contactos de Clara", "Segunda especialidad diferenciadora", "2026-08-19", "critico"],
+    "t4": ["Cerrar negociación Cardiología", "En charla activa", "2026-08-25", "alta"],
+    "t5": ["Reunión con Marcelo — definir modalidad", "A demanda vs. turno programado · imágenes portátiles", "2026-08-26", "alta"],
+    "t6": ["Tramitar habilitación Radiofísica Sanitaria (Marcelo)", "Art. 9.2.d · Colegio de Médicos", "2026-08-27", "alta"],
+    "t7": ["Confirmar Ginecología/Obstetricia — Dr. Medina", "Opción A", "2026-09-01", "normal"],
+    "t8": ["Contactar candidatos de Nutrición", "2 candidatos en agenda", "2026-09-02", "normal"],
+    "t9": ["Investigar candidato para Gastroenterología", "", "2026-09-03", "normal"],
+    "t10": ["Reunión con Iván Soule — arrancar trámite", "Primer paso formal, depende de la fecha de apertura", "2026-08-20", "critico"],
+    "t11": ["Obtener planos y documentación del local", "Medidas oficiales", "2026-09-07", "alta"],
+    "t12": ["Certificado de habilitación eléctrica y gas", "", "2026-09-08", "alta"],
+    "t13": ["Confeccionar cartelería obligatoria", "Horarios, matrícula, derechos del paciente", "2026-09-21", "normal"],
+    "t14": ["Contratar seguro de responsabilidad civil", "", "2026-09-22", "normal"],
+    "t15": ["Decidir modelo: particular o con OOSS", "Define toda la estrategia comercial", "2026-08-24", "critico"],
+    "t16": ["Si OOSS: iniciar gestión convenio IOMA", "Prioridad zona", "2026-09-09", "alta"],
+    "t17": ["Si OOSS: gestionar convenio PAMI", "", "2026-09-10", "alta"],
+    "t18": ["Charlar con cada profesional sobre su preferencia", "Particular vs. OOSS", "2026-09-17", "normal"],
+    "t19": ["Diseñar plan de lanzamiento en fases", "Contingencia — sombrero verde", "2026-09-16", "alta"],
+    "t20": ["Crear perfil Google My Business", "Policlínica Serrano", "2026-09-28", "alta"],
+    "t21": ["Abrir Instagram y Facebook", "", "2026-09-29", "alta"],
+    "t22": ["Landing page / web simple", "Especialidades, horarios y turnos", "2026-09-30", "normal"],
+    "t23": ["Organizar Jornada de Salud Comunitaria", "Lanzamiento, diciembre 2026", "2026-10-29", "normal"],
+    "t24": ["Alianzas con farmacias y comercios del pueblo", "Puntos de info", "2026-11-02", "normal"],
+    "t25": ["Confirmar valor final del alquiler y condiciones", "", "2026-09-23", "alta"],
+    "t26": ["Definir distribución de honorarios por profesional", "Porcentajes", "2026-09-24", "alta"],
+    "t27": ["Definir sistema de turnos / software de gestión", "", "2026-10-01", "normal"],
+    "t28": ["Estrategia Concepción: absorber o competir", "Con consultorios vecinos", "2026-10-05", "normal"],
+    "t29": ["Contratar secretaria/administrativa", "Inicio estimado noviembre 2026", "2026-11-03", "normal"]};
+  var NEW_IDS = ["t30","t31","t32","t33"];
+  var REPROG_KEY = "serranos-pendientes-reprog-2027";
+  var BACKUP_KEY = "serranos-pendientes-backup-2026";
 
   var DEADLINE = new Date("2027-03-01T00:00:00-03:00");
   var STORAGE_KEY = "serranos-pendientes-v3";
@@ -438,10 +475,34 @@
     } catch(e){ return null; }
   }
 
+  function reprogramar(list){
+    if (list.some(function(t){ return NEW_IDS.indexOf(t.id) >= 0; })) return list;
+    list.forEach(function(t){
+      var prev = PREV_TASKS[t.id];
+      if (!prev || t.done) return;
+      var def = DEFAULT_TASKS.filter(function(d){ return d.id === t.id; })[0];
+      if (t.title === prev[0]) t.title = def.title;
+      if ((t.note || "") === prev[1]) t.note = def.note;
+      if (t.date === prev[2]) t.date = def.date;
+      if (t.priority === prev[3]) t.priority = def.priority;
+      if (def.done) t.done = true;
+    });
+    return list.concat(DEFAULT_TASKS.filter(function(d){ return NEW_IDS.indexOf(d.id) >= 0; }).map(clone));
+  }
+
   function loadTasks(){
     var raw = localStorage.getItem(STORAGE_KEY);
+    var yaReprog = localStorage.getItem(REPROG_KEY);
+    localStorage.setItem(REPROG_KEY, "1");
     if (raw) {
-      try { return JSON.parse(raw); } catch(e){}
+      try {
+        var saved = JSON.parse(raw);
+        if (yaReprog) return saved;
+        localStorage.setItem(BACKUP_KEY, raw);
+        saved = reprogramar(saved);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+        return saved;
+      } catch(e){}
     }
     var migrated = migrateFromV2();
     if (migrated) return migrated;
@@ -503,7 +564,7 @@
       try {
         var parsed = JSON.parse(reader.result);
         if (!Array.isArray(parsed)) throw new Error("formato inválido");
-        tasks = parsed;
+        tasks = reprogramar(parsed);
         persist();
         render();
         markDirty();
